@@ -3,6 +3,7 @@ require('dotenv').config();
 
 // Get the MongoDB connection URI from the .env file
 const mongodbURI = process.env.MONGODB_URI;
+//const mongodbURI = 'mongodb://127.0.0.1:27017/carpool';
 
 // Create a function to connect to the database
 const connectDB = async () => {

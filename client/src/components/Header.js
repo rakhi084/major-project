@@ -33,11 +33,13 @@ export default function Header() {
         <div className="nav-logo">
           <h1>
             <Link to="/" className="logo">
-              PG Finder
+              Insta stay
             </Link>
           </h1>
         </div>
-        <div className={`nav-links ${showMobileMenu ? "show-mobile-menu" : ""}`}>
+        <div
+          className={`nav-links ${showMobileMenu ? "show-mobile-menu" : ""}`}
+        >
           <Link to="/">Home</Link>
           <Link to="/contact">Contact</Link>
           <Link to="/about">About</Link>
@@ -51,29 +53,19 @@ export default function Header() {
               <Link to="/register">Register</Link>
             </>
           )}
-          {loggedIn ? (
-            <Link to="/profile">Profile</Link>
-          ) : (
-            <></>
-          )}
+          {loggedIn ? <Link to="/profile">Profile</Link> : <></>}
         </div>
         <div className="nav-cta">
           <div className="mobile-menu-icon" onClick={toggleMobileMenu}>
             <div className="bar"></div>
             <div className="bar"></div>
             <div className="bar"></div>
-            
           </div>
-          
         </div>
       </nav>
     </header>
   );
 }
-
-
-
-
 
 // import React, { useEffect, useState } from "react";
 // import { Link } from "react-router-dom";

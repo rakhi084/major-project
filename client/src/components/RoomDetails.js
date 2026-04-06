@@ -124,12 +124,12 @@ function RoomDetails() {
               {availability === "true" ? "Available" : "Not Available"}
             </div>
 
-            <div className="rating-style">
+            {/* <div className="rating-style">
               Rating: {peopleRated > 0 ? rating : "Not rated yet"}
             </div>
             <div className="people-rated-style">
               (Rated by {peopleRated} people)
-            </div>
+            </div> */}
             {/* Conditionally render the buttons based on ownership */}
             {isOwner ? (
               <button className="delete-room-button" onClick={handleDeleteRoom}>
@@ -137,10 +137,10 @@ function RoomDetails() {
               </button>
             ) : isAvailable ? (
               <div>
-                <button className="book-now-button">Book Now</button>
-                <button className="shedule-now-button" onClick={handleSchedule}>
+                {/* <button className="book-now-button">Book Now</button> */}
+                {/* <button className="shedule-now-button" onClick={handleSchedule}>
                   Schedule an offline visit
-                </button>
+                </button> */}
               </div>
             ) : null}
           </div>

@@ -80,7 +80,7 @@ function RoomCard(props) {
           <strong className="room-card-bold-text">Address</strong> -{" "}
           {addressLine1}, {area}, {city}
         </p>
-        <p className="rating">
+        {/* <p className="rating">
           <strong className="room-card-bold-text">Rating:</strong>
           <span className="rating-value">{rating}</span>
           <span className="review-count">
@@ -88,7 +88,7 @@ function RoomCard(props) {
             {peopleRated}
           </span>
           <span className="rating-text">{ratingText}</span>
-        </p>
+        </p> */}
         <div className="features">
           {featureIcons.map((icon, index) => (
             <i key={index} className={`fas ${icon.trim()}`}></i>
@@ -102,7 +102,7 @@ function RoomCard(props) {
           <button className="check-details-button" onClick={handleCheckDetails}>
             Check Details
           </button>
-          {!isOwner && <button className="book-button">Book Now</button>}
+          {/* {!isOwner && <button className="book-button">Book Now</button>} */}
         </div>
       </div>
     </div>
